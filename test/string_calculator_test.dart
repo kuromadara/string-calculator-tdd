@@ -13,5 +13,9 @@ void main() {
   test('returns sum of two comma separated numbers', () {
     expect(StringCalculator.add("1,2"), 3);
   });
-  
+
+  test('returns sum of multiple numbers', () {
+    expect(StringCalculator.add("1,2,3,4"), 10);
+  });
+
 }
